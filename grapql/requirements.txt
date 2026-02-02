@@ -1,0 +1,11 @@
+fastapi==0.110.0
+strawberry-graphql==0.221.0
+uvicorn==0.29.0
+
+kafka-python==2.0.2
+redis==5.0.1
+
+sqlalchemy==2.0.25
+psycopg2-binary==2.9.9
+
+python-dotenv==1.0.1
